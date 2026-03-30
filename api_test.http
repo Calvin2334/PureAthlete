@@ -1,0 +1,36 @@
+### Signup new user
+POST http://localhost:3000/signup
+Content-Type: application/json
+
+{
+  "username": "alice",
+  "password": "password123"
+}
+
+###
+
+### Login existing user
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "username": "alice",
+  "password": "password123"
+}
+### LOGIN
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "username": "alice",
+    "password": "password123"
+}
+### ME ROUTE
+GET http://localhost:3000/me
+Authorization: a533a092-7137-4e50-8dc7-e1ae122d1748
+
+###
+
+### Get my profile (replace token with token you got from login)
+GET http://localhost:3000/me
+Authorization: <paste-token-here>

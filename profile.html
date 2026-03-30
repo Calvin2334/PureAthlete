@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>My Profile</h1>
+
+        <!-- DISPLAY PROFILE INFO -->
+        <div class="section">
+            <img id="profile-pic" src="" alt="Profile Picture" class="pfp">
+            <h2 id="profile-username"></h2>
+            <p id="profile-bio"></p>
+             <p id="profile-date"></p>
+        </div>
+        
+        <!-- BACK & SETTINGS BTN -->
+        <button class="back-btn" onclick="goBack()">Back to Dashboard</button>
+        <button class ="settings-btn" onclick="gotoSettings()"> Settings</button>
+    </div>
+    <script src="theme.js"></script>
+    <script src="profile.js"></script>
+
+</body>
+</html>

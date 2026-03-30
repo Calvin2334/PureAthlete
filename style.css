@@ -1,0 +1,84 @@
+
+/*reset defaults*/
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Full page layout*/
+body{
+    background: #f2f5f9;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* Main container*/
+.container{
+    width: 450px;
+}
+
+/* App Title */
+h1{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #222;
+}
+
+/*Section sytle*/
+.section{
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+
+/* Section titles */
+.section h2{
+    margin-bottom: 15px;
+    font-size: 20px;
+    color:#333
+}
+
+
+/*inputs*/
+input{
+    width: 100%;
+    pad: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+/*Buttons*/
+button{
+    width:100%;
+    padding: 12px;
+    background: #4C7FFF;
+    columns: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.2s;
+    }
+
+button:hover{
+    background:#3a63d5;
+}
+
+
+/*Profile box*/
+#profile-info{
+    background: #eef3ff;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    white-space: pre-wrap;
+}

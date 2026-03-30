@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - PureAthletics</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="welcome-text">Welcome!</h1>
+
+        <div class="dash-grid">
+
+            <div class="card" onclick="goToProfile()">
+                <h2>My Profile</h2>
+                <p>View and edit your personal information.</p>
+            </div>
+
+            <div class="card" onclick="goToWorkouts()">
+                <h2>Workouts</h2>
+                <p>Track your workouts and progress.</p>
+            </div>
+
+            <div class="card" onclick="goToStats()">
+                <h2>Stats</h2>
+                <p>See your performance analytics.</p>
+            </div>
+
+            <div class="card" onclick="goToMessages()">
+                <h2>Messages</h2>
+                <p>Communicate and sync with friends.</p>
+            </div>
+
+            <div class="card" onclick="goToSettings()">
+                <h2>Settings</h2>
+                <p>Manage your account settings.</p>
+            </div>
+
+            <div class="card logout" onclick="logout()">
+                <h2>Logout</h2>
+                <p>Sign out of your account.</p>
+            </div>
+
+        </div>
+    </div>
+    <script src="theme.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

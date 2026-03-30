@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Settings</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Settings</h1>
+
+        <div class="section">
+            <h2>Appearance</h2>
+            <label>
+                <input type="checkbox" id="dark-toggle">
+                Dark Mode
+            </label>
+        </div>
+     <!-- UPDATE USERNAME -->
+        <div class="section">
+            <h2>Update Username</h2>
+            <input type="text" id="new-username" placeholder="New Username">
+            <button onclick="updateUsername()">Update Username</button>
+        </div>
+
+         <!-- UPDATE PASSWORD -->
+        <div class="section">
+            <h2>Update Password</h2>
+            <input type="password" id="new-password" placeholder="New Password">
+            <button onclick="updatePassword()">Update Password</button>
+        </div>
+
+        <!-- PROFILE PICTURE -->
+        <div class="section">
+            <h3>Profile Picture</h3>
+            <input type="file" id="new-pic">
+            <button onclick="updateProfilePic()">Upload Picture</button>
+        </div>
+
+        <!-- EDIT BIO -->
+        <div class="section">
+            <h3>Edit Bio</h3>
+            <textarea id="new-bio" placeholder="Write your bio..."></textarea>
+            <button onclick="updateBio()">Update Bio</button>
+
+        </div>
+
+         <!-- DELETE ACCOUNT -->
+        <div class="section danger">
+            <h2>Delete Account</h2>
+            <button onclick="deleteAccount()">Delete My Account</button>
+
+        </div>
+
+ <!-- BACK BTN -->
+        <button class="back-btn" onclick="goBack()">Back to Dashboard</button>
+    </div>
+   
+    <script src="theme.js"></script>
+    <script src="settings.js"></script>
+</body>
+</html>

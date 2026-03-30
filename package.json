@@ -1,0 +1,14 @@
+{
+  "name": "pureathletics",
+  "version": "1.0.0",
+  "description": "Backend server for PureAthletics project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Calvin D. Claiborne",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

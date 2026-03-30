@@ -1,0 +1,141 @@
+body{
+    background: #f2f5f9;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width: 900px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 36px;
+    color: #222;
+    }
+
+.dash-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0px 3px 12px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.card h2{
+    margin-bottom: 10px;
+    color: #3a63d5
+}
+
+.card.logout{
+    background: #ff4e4e;
+    color: white;
+}
+
+.card.logout:hover{
+    background: #d63b3b;
+    transform: translateY(-5px);
+}
+
+textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #ccc;
+    
+}
+
+.workout-card{
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+.delete-btn{
+    background: #ff4e4e;
+    padding: 8px 12px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+
+.pfp{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #333;
+    margin-bottom: 10px;
+}
+
+/* dark mode */
+
+body.dark{
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark .container{
+    color: #ffffff;
+}
+
+body.dark .card{
+    background-color:  #1e1e1e;
+    border: 1px solid #333;
+    color: #ffffff;
+    box-shadow: none;
+}
+
+body.dark .card h2{
+    color:#9bb6ff;
+}
+
+
+body.dark .card p{
+    color: #d7d7d7;
+}
+
+body.dark input,
+body.dark textarea{
+    background-color: #2a2a2a;
+    color: #fff;
+    border: 1px solid #555;
+}
+
+body.dark button{
+    background-color: #333;
+    color: #fff;
+}
+
+body.dark button:hover{
+    background-color: #444;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark p,body.dark label{
+    color: #fff;
+}
+/* make workout look like nike training club */
+/* calorie tracker like myfitnesspal 
+*/
